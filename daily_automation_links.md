@@ -1,9 +1,9 @@
 # Victor Automated Daily YouTube Registry
 
-- **Updated (America/Denver):** 2026-12-13 19:26 MST
+- **Updated (America/Denver):** 2026-12-14 12:27 MST
 - **Verified Active Channels:** 10 / 10
 - **Daily Peak Cadence:** `12:00`, `15:00`, `19:00` America/Denver (+2 min channel stagger)
-- **Total Scheduled/Published Uploads Tracked:** 83
+- **Total Scheduled/Published Uploads Tracked:** 91
 
 | Date (Denver) | Slot | Channel | Handle | Campaign | Publish (Denver) | Privacy | Short URL | Title | Comment Status | Submit Route |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -90,3 +90,11 @@
 | `2026-12-13` | S3 | **veectorclips** | `@veectorclips` | `zeds_dead` | `2026-12-13 19:14 MST` | `public` | [https://youtube.com/shorts/6w8cUTKrnsY](https://youtube.com/shorts/6w8cUTKrnsY) | Night 1 Mainstage Climax From Above 🔥 @zedsdead #shorts | `posted_unpinned (pin in Studio UI)` | Organic / Niche growth (CR pool paused at $1,750/$1,750) |
 | `2026-12-13` | S3 | **Raw Takes** | `@rawtakesshow` | `elizabeth_holmes` | `2026-12-13 19:16 MST` | `public` | [https://youtube.com/shorts/8gQsao-NOjk](https://youtube.com/shorts/8gQsao-NOjk) | Why Elizabeth Holmes' Assistant Questioned the Sudden Pay Bump #AvALIVE #Shorts | `posted_unpinned (pin in Studio UI)` | Discord Clippy / Organic (note Dec 8 original deadline — check live before claiming payout) |
 | `2026-12-13` | S3 | **Money Sense** | `@moneysensehq` | `elizabeth_holmes` | `2026-12-13 19:18 MST` | `public` | [https://youtube.com/shorts/KoH3gkkWeCg](https://youtube.com/shorts/KoH3gkkWeCg) | The Email That Made Elizabeth Holmes' Assistant Pause #AvALIVE #Shorts | `posted_unpinned (pin in Studio UI)` | Discord Clippy / Organic (note Dec 8 original deadline — check live before claiming payout) |
+| `2026-12-14` | S1 | **Tech Prologue** | `@tech-prologue` | `social_reckoning` | `2026-12-14 12:00 MST` | `public` | [https://youtube.com/shorts/b1wTVr_OOpA](https://youtube.com/shorts/b1wTVr_OOpA) | Inside The Meeting Where Nobody Wanted To Blink First #TheSocialReckoning | `posted_unpinned (pin in Studio UI)` | Discord Clippy (#submit-clips) — re-verify live campaign window & tick Paid Promotion in Studio UI |
+| `2026-12-14` | S1 | **Bass Wave** | `@basswaive` | `zeds_dead` | `2026-12-14 12:02 MST` | `public` | [https://youtube.com/shorts/ifkBwoD7K3M](https://youtube.com/shorts/ifkBwoD7K3M) | Slalom Run Between Stage Columns ⚡ @zedsdead #shorts | `posted_unpinned (pin in Studio UI)` | Organic / Niche growth (CR pool paused at $1,750/$1,750) |
+| `2026-12-14` | S1 | **Viral Clips** | `@viralclips-w5n` | `samara_cyn` | `2026-12-14 12:04 MST` | `public` | [https://youtube.com/shorts/sAjyoG53jBo](https://youtube.com/shorts/sAjyoG53jBo) | Samara Cyn Locked In on Samara Cyn @ Paradiso Upstairs (2026-09-03 #SamaraCyn #Shorts | `posted_unpinned (pin in Studio UI)` | Discord Clippy (within 1 hr of live publish & <1,000 views) |
+| `2026-12-14` | S1 | **Ediiiiiitz** | `@ediiiiiitz` | `samara_cyn` | `2026-12-14 12:06 MST` | `public` | [https://youtube.com/shorts/rloiIXCOLZE](https://youtube.com/shorts/rloiIXCOLZE) | Samara Cyn Locked In on LONDON | Samara Cyn performs Nomad [DETOUR #SamaraCyn #Shorts | `posted_unpinned (pin in Studio UI)` | Discord Clippy (within 1 hr of live publish & <1,000 views) |
+| `2026-12-14` | S1 | **zeds archive** | `@zedsarchive-u6f` | `zeds_dead` | `2026-12-14 12:08 MST` | `public` | [https://youtube.com/shorts/RL2X_gDMxmI](https://youtube.com/shorts/RL2X_gDMxmI) | Seismic 140 Dubstep From The Sky 🔊 @zedsdead #shorts | `posted_unpinned (pin in Studio UI)` | Organic / Niche growth (CR pool paused at $1,750/$1,750) |
+| `2026-12-14` | S1 | **viral clips** | `@viralclips-v9z` | `next_level_baker` | `2026-12-14 12:10 MST` | `private` | [https://youtube.com/shorts/DHTg4BIPfWc](https://youtube.com/shorts/DHTg4BIPfWc) | Dumping Way Too Much Cayenne In Your Holiday Dessert For Candace #NextLevelBaker #Shorts | `pending_post_after_publish` | Discord Clippy — re-verify ~Dec 10 campaign end date before relying on payout |
+| `2026-12-14` | S1 | **Pulsewave** | `@pulsewavesessions` | `zeds_dead` | `2026-12-14 12:12 MST` | `private` | [https://youtube.com/shorts/sF12SZpHJ2A](https://youtube.com/shorts/sF12SZpHJ2A) | Wait For The Drop... ⏳ @zedsdead #shorts | `pending_post_after_publish` | Organic / Niche growth (CR pool paused at $1,750/$1,750) |
+| `2026-12-14` | S1 | **veectorclips** | `@veectorclips` | `zeds_dead` | `2026-12-14 12:14 MST` | `private` | [https://youtube.com/shorts/yV6VWHkPfuE](https://youtube.com/shorts/yV6VWHkPfuE) | Bass So Heavy It Should Be Illegal 🚨 @zedsdead #shorts | `pending_post_after_publish` | Organic / Niche growth (CR pool paused at $1,750/$1,750) |

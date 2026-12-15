@@ -1,9 +1,9 @@
 # Victor Automated Daily YouTube Registry
 
-- **Updated (America/Denver):** 2026-12-14 15:25 MST
-- **Verified Active Channels:** 10 / 10
+- **Updated (America/Denver):** 2026-12-15 01:31 MST
+- **Verified Active Channels:** 1 / 10
 - **Daily Peak Cadence:** `12:00`, `15:00`, `19:00` America/Denver (+2 min channel stagger)
-- **Total Scheduled/Published Uploads Tracked:** 91
+- **Total Scheduled/Published Uploads Tracked:** 96
 
 | Date (Denver) | Slot | Channel | Handle | Campaign | Publish (Denver) | Privacy | Short URL | Title | Comment Status | Submit Route |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -98,3 +98,8 @@
 | `2026-12-14` | S1 | **viral clips** | `@viralclips-v9z` | `next_level_baker` | `2026-12-14 12:10 MST` | `public` | [https://youtube.com/shorts/DHTg4BIPfWc](https://youtube.com/shorts/DHTg4BIPfWc) | Dumping Way Too Much Cayenne In Your Holiday Dessert For Candace #NextLevelBaker #Shorts | `posted_unpinned (pin in Studio UI)` | Discord Clippy — re-verify ~Dec 10 campaign end date before relying on payout |
 | `2026-12-14` | S1 | **Pulsewave** | `@pulsewavesessions` | `zeds_dead` | `2026-12-14 12:12 MST` | `public` | [https://youtube.com/shorts/sF12SZpHJ2A](https://youtube.com/shorts/sF12SZpHJ2A) | Wait For The Drop... ⏳ @zedsdead #shorts | `posted_unpinned (pin in Studio UI)` | Organic / Niche growth (CR pool paused at $1,750/$1,750) |
 | `2026-12-14` | S1 | **veectorclips** | `@veectorclips` | `zeds_dead` | `2026-12-14 12:14 MST` | `public` | [https://youtube.com/shorts/yV6VWHkPfuE](https://youtube.com/shorts/yV6VWHkPfuE) | Bass So Heavy It Should Be Illegal 🚨 @zedsdead #shorts | `posted_unpinned (pin in Studio UI)` | Organic / Niche growth (CR pool paused at $1,750/$1,750) |
+| `2026-12-15` | S1 | **Raw Takes** | `@rawtakesshow` | `farline` | `2026-12-15 09:00 MST` | `private` | [https://youtube.com/shorts/LBDFd0GOdGU](https://youtube.com/shorts/LBDFd0GOdGU) | Your Love Is All I Ever Needed... #Farline #GoingHome #Shorts | `pending_post_after_publish` | contentrewards.com as wetball44 (within 30 min of live publish; $2/1K @ 1k+ views; set Related Video d7RI8VuXNVw & pin Spotify comment) |
+| `2026-12-15` | S2 | **Raw Takes** | `@rawtakesshow` | `farline` | `2026-12-15 12:16 MST` | `private` | [https://youtube.com/shorts/iuQW3n-XO4w](https://youtube.com/shorts/iuQW3n-XO4w) | Through The Noise And Through The Lights #Farline #GoingHome #Shorts | `pending_post_after_publish` | contentrewards.com as wetball44 (within 30 min of live publish; $2/1K @ 1k+ views; set Related Video d7RI8VuXNVw & pin Spotify comment) |
+| `2026-12-15` | S3 | **Raw Takes** | `@rawtakesshow` | `farline` | `2026-12-15 15:16 MST` | `private` | [https://youtube.com/shorts/4dAsNNYf27Y](https://youtube.com/shorts/4dAsNNYf27Y) | I'm Finally Going Home (Final Chorus) #Farline #GoingHome #Shorts | `pending_post_after_publish` | contentrewards.com as wetball44 (within 30 min of live publish; $2/1K @ 1k+ views; set Related Video d7RI8VuXNVw & pin Spotify comment) |
+| `2026-12-15` | S4 | **Raw Takes** | `@rawtakesshow` | `farline` | `2026-12-15 18:00 MST` | `private` | [https://youtube.com/shorts/LD9OAv6zTZE](https://youtube.com/shorts/LD9OAv6zTZE) | Driving Home Tonight With Only You Inside #Farline #GoingHome #Shorts | `pending_post_after_publish` | contentrewards.com as wetball44 (within 30 min of live publish; $2/1K @ 1k+ views; set Related Video d7RI8VuXNVw & pin Spotify comment) |
+| `2026-12-15` | S5 | **Raw Takes** | `@rawtakesshow` | `farline` | `2026-12-15 21:00 MST` | `private` | [https://youtube.com/shorts/wZFJfkz7Ugk](https://youtube.com/shorts/wZFJfkz7Ugk) | Keep Coming Back For More... Going Home #Farline #GoingHome #Shorts | `pending_post_after_publish` | contentrewards.com as wetball44 (within 30 min of live publish; $2/1K @ 1k+ views; set Related Video d7RI8VuXNVw & pin Spotify comment) |

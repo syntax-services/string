@@ -1,9 +1,9 @@
 # Victor Automated Daily YouTube Registry
 
-- **Updated (America/Denver):** 2026-12-16 03:36 MST
+- **Updated (America/Denver):** 2026-12-16 08:25 MST
 - **Verified Active Channels:** 10 / 10
 - **Daily Peak Cadence:** `13:00`, `15:30`, `18:00`, `20:30`, `23:00` WAT (`05:00`, `07:30`, `10:00`, `12:30`, `15:00` America/Denver, +2 min channel stagger)
-- **Total Scheduled/Published Uploads Tracked:** 149
+- **Total Scheduled/Published Uploads Tracked:** 154
 
 | Date (Denver) | Slot | Channel | Handle | Campaign | Publish (WAT) | Publish (UTC) | Privacy | Short URL | Title | Comment Status | Submit Route |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -156,3 +156,8 @@
 | `2026-12-16` | S3 | **Raw Takes** | `@rawtakesshow` | `next_level_baker` | `2026-12-17 03:16 WAT` | `2026-12-17T02:16:00Z` | `private` | [https://youtube.com/shorts/y7JQoHj84R4](https://youtube.com/shorts/y7JQoHj84R4) | Judges Walk In And Every Second Matters Right Now #NextLevelBaker #Shorts | `pending_post_after_publish` | Discord Clippy — re-verify ~Dec 10 campaign end date before relying on payout |
 | `2026-12-16` | S3 | **Money Sense** | `@moneysensehq` | `next_level_baker` | `2026-12-17 03:18 WAT` | `2026-12-17T02:18:00Z` | `private` | [https://youtube.com/shorts/9zvqfLphzEE](https://youtube.com/shorts/9zvqfLphzEE) | This Festive Bake Could Save Or End Your Whole Run #NextLevelBaker #Shorts | `pending_post_after_publish` | Discord Clippy — re-verify ~Dec 10 campaign end date before relying on payout |
 | `2026-12-16` | S2 | **Tech Prologue** | `@tech-prologue` | `elizabeth_holmes` | `2026-12-16 23:00 WAT` | `2026-12-16T22:00:00Z` | `private` | [https://youtube.com/shorts/2xI5tPNtGeE](https://youtube.com/shorts/2xI5tPNtGeE) | Elizabeth Holmes' Assistant Tells the Crazy Lunch Story #AvALIVE #Shorts | `pending_post_after_publish` | Discord Clippy / Organic (note Dec 8 original deadline — check live before claiming payout) |
+| `2026-12-16` | S1 | **Tech Prologue** | `@tech-prologue` | `social_reckoning` | `2026-12-17 01:30 WAT` | `2026-12-17T00:30:00Z` | `private` | [https://youtube.com/shorts/hZMln_DyaDY](https://youtube.com/shorts/hZMln_DyaDY) | She Found What Ten Days On An Algorithm Actually Does #TheSocialReckoning | `pending_post_after_publish` | Discord Clippy (#submit-clips) — re-verify live campaign window & tick Paid Promotion in Studio UI |
+| `2026-12-16` | S1 | **Raw Takes** | `@rawtakesshow` | `social_reckoning` | `2026-12-17 05:50 WAT` | `2026-12-17T04:50:00Z` | `private` | [https://youtube.com/shorts/r6uXwzeZNUg](https://youtube.com/shorts/r6uXwzeZNUg) | Demanding The Algorithm Code In The Middle Of A Crisis #TheSocialReckoning | `pending_post_after_publish` | Discord Clippy (#submit-clips) — re-verify live campaign window & tick Paid Promotion in Studio UI |
+| `2026-12-16` | S2 | **viral clips** | `@viralclips-v9z` | `social_reckoning` | `2026-12-17 05:40 WAT` | `2026-12-17T04:40:00Z` | `private` | [https://youtube.com/shorts/EzNFSnWh19o](https://youtube.com/shorts/EzNFSnWh19o) | Explaining How Engagement Scoring Hooks An Entire Feed #TheSocialReckoning | `pending_post_after_publish` | Discord Clippy (#submit-clips) — re-verify live campaign window & tick Paid Promotion in Studio UI |
+| `2026-12-16` | S2 | **Money Sense** | `@moneysensehq` | `social_reckoning` | `2026-12-17 05:50 WAT` | `2026-12-17T04:50:00Z` | `private` | [https://youtube.com/shorts/74OK0Dmzl1I](https://youtube.com/shorts/74OK0Dmzl1I) | On The Record He Admitted His Platform Felt Untouchable #TheSocialReckoning | `pending_post_after_publish` | Discord Clippy (#submit-clips) — re-verify live campaign window & tick Paid Promotion in Studio UI |
+| `2026-12-16` | S3 | **Tech Prologue** | `@tech-prologue` | `social_reckoning` | `2026-12-17 04:00 WAT` | `2026-12-17T03:00:00Z` | `private` | [https://youtube.com/shorts/9gvzmqkyBgQ](https://youtube.com/shorts/9gvzmqkyBgQ) | One Quote Changed The Entire Room In Five Seconds #TheSocialReckoning | `pending_post_after_publish` | Discord Clippy (#submit-clips) — re-verify live campaign window & tick Paid Promotion in Studio UI |
